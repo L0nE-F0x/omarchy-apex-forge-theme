@@ -1,0 +1,209 @@
+# Apex Forge · Singularity City
+# Use ember for hover and selection, amber for keyboard focus. Quiet surfaces
+# leave the full border gradient to the active window.
+
+[bar]
+background       = "#09090b"
+# Retain enough contrast against the afternoon sky.
+background-alpha = 0.92
+text             = "#ffffff"
+# Attention states (recording, voxtype, alerts, updates). Stock is red
+# (#FF4D6D), which sits outside the ember family. Amber still shouts but
+# stays in-palette — swap back to "#FF4D6D" if you want recording to read
+# as a conventional red.
+active           = "#FCA311"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+# The theme signature. Every surface below inherits from these two, so the
+# window borders, notifications, popups and the workspace hover card all
+# share one gradient.
+active-border            = "rgba(ff6b35ee) rgba(fca311ee) 45deg"
+active-border-foreground = "rgba(ff6b35ee) rgba(fca311ee) 45deg"
+
+[controls]
+# --- the heart of this file ---------------------------------------------
+# Four states, deliberately distinct. Stock makes hover and focus identical
+# and paints all four white; here idle recedes, the mouse warms it, the
+# keyboard picks it out in amber, and a committed choice sits in ember.
+
+# Normal: idle chrome, should sit back and not compete with content.
+normal-color        = "#ffffff"
+normal-fill-alpha   = 0.03
+normal-border       = "#71717a"
+normal-border-width = 1
+normal-border-alpha = 0.32
+
+# Hover-cursor: mouse hover and the panel keyboard cursor. Warms to ember.
+hover-cursor-color        = "#FF6B35"
+hover-cursor-fill-alpha   = 0.08
+hover-cursor-border       = "#FF6B35"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.30
+
+# Focus: Qt activeFocus. The stock template mirrors hover here and invites
+# themes to differentiate — so keyboard focus takes amber, the other end of
+# the gradient. You can always tell whether the mouse or the keyboard put
+# you somewhere.
+focus-color        = "#FCA311"
+focus-fill-alpha   = 0.10
+focus-border       = "#FCA311"
+focus-border-width = 1
+focus-border-alpha = 0.65
+
+# Selected: a persistent, committed choice. Strongest ember presence.
+selected-color        = "#FF6B35"
+selected-fill-alpha   = 0.14
+selected-border       = "#FF6B35"
+selected-border-width = 1
+selected-border-alpha = 0.45
+
+# Momentary fills.
+pressed-fill-alpha   = 0.20
+selection-fill-alpha = 0.32
+
+[spacing]
+# Left at the stock scale deliberately: density is a personal preference
+# rather than theme identity. Uncomment any token below to tune.
+scale = 1.0
+scale-with-font = true
+# xxs                       = 2
+# xs                        = 3
+# sm                        = 4
+# md                        = 6
+# lg                        = 8
+# xl                        = 10
+# xxl                       = 12
+# xxxl                      = 14
+# huge                      = 18
+# control-gap               = 8
+# control-padding-x         = 10
+# control-padding-y         = 6
+# input-padding-y           = 7
+# control-height            = 28
+# popup-row-height          = 28
+# row-gap                   = 8
+# row-padding-x             = 12
+# label-gap                 = 4
+# panel-gap                 = 14
+# panel-padding             = 18
+# popup-padding             = 14
+# dropdown-width            = 240
+# searchable-dropdown-width = 260
+# number-field-width        = 120
+# searchable-popup-min-height = 220
+
+[font]
+base-size = 12
+# caption       = 10
+# body-small    = 11
+# body          = 12
+# subtitle      = 13
+# title         = 14
+# heading       = 16
+# display       = 24
+# display-large = 28
+# icon-small    = 11
+# icon          = 14
+# icon-large    = 18
+
+[popups]
+# Bar flyouts, dropdowns, OSD — and the workspace hover card.
+background       = "#09090b"
+# A touch of glass so the ember gradient border has something to sit against.
+background-alpha = 0.95
+text             = "#ffffff"
+border           = "hyprland.active-border"
+border-alpha     = 0.46
+
+[tooltip]
+background       = "#09090b"
+background-alpha = 0.96
+text             = "#ffffff"
+border           = "#71717a"
+border-alpha     = 0.50
+
+[notifications]
+background       = "#09090b"
+background-alpha = 0.96
+text             = "#ffffff"
+border           = "hyprland.active-border"
+border-alpha     = 0.52
+countdown        = "#FF6B35"
+
+[launcher]
+background                = "#09090b"
+background-alpha          = 0.94
+text                      = "#ffffff"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 0.52
+# Scrim uses darker_background rather than background, so the card floats
+# instead of blending into the wash behind it.
+scrim                     = "#050506"
+scrim-alpha               = 0.52
+# Ember wash under the selected row with white text on top, rather than
+# stock's white wash with ember text — the row itself glows, and the label
+# keeps full contrast.
+selected-background       = "#FF6B35"
+selected-background-alpha = 0.13
+selected-text             = "#ffffff"
+selected-border           = "hyprland.active-border-foreground"
+selected-border-alpha     = 0.35
+
+[menu]
+background                = "#09090b"
+background-alpha          = 0.97
+text                      = "#ffffff"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 0.52
+scrim                     = "#050506"
+scrim-alpha               = 0.52
+selected-background       = "#FF6B35"
+selected-background-alpha = 0.13
+selected-text             = "#ffffff"
+selected-border           = "hyprland.active-border-foreground"
+selected-border-alpha     = 0.35
+
+[polkit]
+background       = "#09090b"
+background-alpha = 0.97
+text             = "#ffffff"
+# Errors stay red on purpose. Ember is the "this is us" colour; red must
+# keep meaning "this went wrong", or a failed auth reads as decoration.
+text-error       = "#FF4D6D"
+border           = "hyprland.active-border"
+border-error     = "#FF4D6D"
+border-alpha     = 1.0
+scrim            = "#050506"
+scrim-alpha      = 0.66
+accent           = "#FF6B35"
+
+[lock]
+background       = "#09090b"
+# More glass than stock (0.8) — the lock screen shows the wallpaper, and
+# the input should feel laid over it rather than punched into it.
+background-alpha = 0.72
+text             = "#ffffff"
+# Stock ships #ababac, a grey that appears nowhere in colors.toml. Use the
+# palette's own muted instead.
+placeholder      = "#71717a"
+text-error       = "#FF4D6D"
+border           = "hyprland.active-border"
+border-active    = "hyprland.active-border"
+border-error     = "#FF4D6D"
+border-alpha     = 1.0
+selection        = "#FF6B35"
+selection-alpha  = 0.45
+
+[image-picker]
+scrim                   = "#050506"
+scrim-alpha             = 0.62
+text                    = "#ffffff"
+selected-border         = "#FF6B35"
+selected-border-alpha   = 1.0
+# Muted rather than white, so unselected slices recede and the ember
+# selection is unmistakable.
+unselected-border       = "#71717a"
+unselected-border-alpha = 0.30

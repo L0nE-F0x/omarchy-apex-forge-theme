@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "lonefox.living-wallpaper",
+  "name": "Living Wallpaper",
+  "version": "3.4.0",
+  "author": "L0nE-F0x",
+  "description": "Animated accretion disk, metro, road traffic and evening lighting for Singularity City. Other living themes can use their original lighting renderer. Pauses while windows cover the desktop.",
+  "kinds": [
+    "service"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}

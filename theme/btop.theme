@@ -1,0 +1,113 @@
+# Apex Forge — btop.
+#
+# Hand-authored; replaces the file Omarchy generates from colors.toml.
+# The generated version pours the whole 16-colour palette in generically and
+# comes out a rainbow: purple CPU box, green mem box, red net box, and CPU /
+# process graphs running teal -> blue -> magenta. None of it means anything.
+#
+# The rule here: EMBER MEANS LOAD, ASH MEANS IDLE. A monitor should encode
+# meaning in colour, not just look tidy. Anything rising toward trouble heats
+# up through the gradient; anything at rest recedes into grey. Temperature is
+# the deliberate exception -- it keeps a real danger signal, because red must
+# go on meaning "too hot" rather than being decoration.
+
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#09090b"
+
+# Main text color
+theme[main_fg]="#ffffff"
+
+# Title color for boxes
+theme[title]="#FF6B35"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#FCA311"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#4a2110"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#ffffff"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#52525b"
+
+# Color of text appearing on top of graphs, i.e uptime and current network graph scaling
+theme[graph_text]="#a1a1aa"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1a1a1d"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#71717a"
+
+# CPU, Memory, Network, Proc box outline colors.
+# Kept distinguishable by intensity within the ember family rather than by
+# hue, so the four boxes still read apart at a glance without a rainbow.
+theme[cpu_box]="#FF6B35"
+theme[mem_box]="#FCA311"
+theme[net_box]="#8c3512"
+theme[proc_box]="#71717a"
+
+# Box divider line and small boxes line color
+theme[div_line]="#3f3f46"
+
+# Temperature graph color. The exception: a genuine cool -> warm -> danger
+# scale, because temperature needs to signal, not decorate.
+theme[temp_start]="#71717a"
+theme[temp_mid]="#FCA311"
+theme[temp_end]="#FF4D6D"
+
+# CPU graph colors: deep ember -> ember -> amber. Load literally heats up.
+theme[cpu_start]="#8c3512"
+theme[cpu_mid]="#FF6B35"
+theme[cpu_end]="#FCA311"
+
+# Mem/Disk free meter — at rest, so it recedes into ash.
+theme[free_start]="#3f3f46"
+theme[free_mid]="#52525b"
+theme[free_end]="#71717a"
+
+# Mem/Disk cached meter — idle too, a step more present than free.
+theme[cached_start]="#52525b"
+theme[cached_mid]="#71717a"
+theme[cached_end]="#a1a1aa"
+
+# Mem/Disk available meter — also at rest.
+theme[available_start]="#3f3f46"
+theme[available_mid]="#52525b"
+theme[available_end]="#71717a"
+
+# Mem/Disk used meter — this is load, so it burns.
+theme[used_start]="#8c3512"
+theme[used_mid]="#FF6B35"
+theme[used_end]="#FCA311"
+
+# Download graph colors — inbound traffic burns.
+theme[download_start]="#8c3512"
+theme[download_mid]="#FF6B35"
+theme[download_end]="#FCA311"
+
+# Upload graph colors — kept neutral so up/down stay tellable apart by
+# warmth rather than by two competing hues.
+theme[upload_start]="#52525b"
+theme[upload_mid]="#a1a1aa"
+theme[upload_end]="#ffffff"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#8c3512"
+theme[process_mid]="#FF6B35"
+theme[process_end]="#FCA311"
+
+# Graph gradient colors (spectrum shades from background to foreground).
+# The generated file emits 5=#ffffff, 6=#a1a1aa, 7=#ffffff -- bright, dim,
+# bright -- which is non-monotonic and makes filled graphs band oddly at the
+# top. This ramp rises steadily: void -> ember -> amber -> hot core.
+theme[gradient_color_0]="#09090b"
+theme[gradient_color_1]="#2a1108"
+theme[gradient_color_2]="#5c2410"
+theme[gradient_color_3]="#8c3512"
+theme[gradient_color_4]="#c14a1f"
+theme[gradient_color_5]="#FF6B35"
+theme[gradient_color_6]="#FCA311"
+theme[gradient_color_7]="#ffe3b0"

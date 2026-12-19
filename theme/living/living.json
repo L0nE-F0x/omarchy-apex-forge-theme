@@ -1,0 +1,4 @@
+{
+  "renderer": "singularity-city",
+  "backgrounds": ["morning.png", "afternoon.png", "evening.png", "night.png"]
+}
