@@ -24,7 +24,7 @@ Or clone and run it yourself:
 ```sh
 git clone https://github.com/L0nE-F0x/omarchy-apex-forge-theme.git
 cd omarchy-apex-forge-theme
-./install.sh
+bash install.sh
 ```
 
 The installer:
@@ -40,7 +40,7 @@ The installer:
 To install the files without switching theme or restarting the shell:
 
 ```sh
-APEX_FORGE_NO_ACTIVATE=1 ./install.sh
+APEX_FORGE_NO_ACTIVATE=1 bash install.sh
 ```
 
 > Don't use `omarchy theme install <repo-url>` for this repo: it only installs a
@@ -92,9 +92,9 @@ Plugin settings go inline on its entry in `~/.config/omarchy/shell.json`, for ex
 curl -fsSL https://raw.githubusercontent.com/L0nE-F0x/omarchy-apex-forge-theme/main/uninstall.sh | bash
 ```
 
-or, from a clone, `./uninstall.sh`.
+or, from a clone, `bash uninstall.sh`.
 
 This backs up and then removes the theme, the plugin and its `shell.json` entry.
 If Apex Forge is the active theme, it switches to Omarchy's default theme first.
 To keep the living-wallpaper plugin for other themes, run
-`APEX_FORGE_KEEP_PLUGIN=1 ./uninstall.sh`.
+`APEX_FORGE_KEEP_PLUGIN=1 bash uninstall.sh`.
